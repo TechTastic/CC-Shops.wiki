@@ -1,3 +1,1 @@
-Welcome to the CC-Shops wiki!
-
-This is a WIP Wiki
+Welcome to the CC Shops wiki! Everything you need is in the sidebar!

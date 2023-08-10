@@ -1,0 +1,1 @@
+Tells you about the event fired when attempting to buy

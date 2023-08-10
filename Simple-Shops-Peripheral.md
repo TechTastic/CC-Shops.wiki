@@ -1,0 +1,1 @@
+This will teach you about the methods for interacting with Simple Shops as well as the Command version specifically for the Command Computer

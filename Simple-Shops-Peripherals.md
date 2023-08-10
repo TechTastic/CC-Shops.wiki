@@ -92,3 +92,98 @@ local owner, uuid = shop.getOwner()
 print("Shop Owner: " .. owner)
 print("Owner UUID: " .. uuid)
 ```
+
+***
+
+## **Simple Shop Command Peripheral**
+_With this peripheral, command computers can not only get information from shops but also **set** new information!
+All Simple Shop Peripheral methods are available._
+
+### **Functions**
+
+#### setStockItem
+`setStockItem(table)`
+
+_This method sets a new stock ItemStack based upon name and amount!_
+```lua
+local shop = peripheral.find("shop")
+
+local newItem = {
+    ["name"] = "minecraft:bedrock",
+    ["count"] = 64
+}
+
+shop.setStockItem(newItem)
+```
+
+***
+
+#### setStockAmount
+`setStockAmount(number)`
+
+_This method sets the stock amount!_
+```lua
+local shop = peripheral.find("shop")
+
+shop.setStockAmount(0)
+```
+
+***
+
+#### setCostItem
+`setCostItem(table)`
+
+_This method sets a new price ItemStack based upon name and amount!_
+```lua
+local shop = peripheral.find("shop")
+
+local newPrice = {
+    ["name"] = "minecraft:diamond_block",
+    ["count"] = 64
+}
+
+shop.setCostItem(newItem)
+```
+
+***
+
+#### setGainsAmount
+`setGainsAmount(table)`
+
+_This method sets the amount of gains within a Shop!_
+```lua
+local shop = peripheral.find("shop")
+
+shop.setGainsAmount(200)
+```
+
+***
+
+#### setBarItem
+`setBarItem(table)`
+
+_This method sets a new Bar if it is a StockBarItem!_
+```lua
+local shop = peripheral.find("shop")
+
+local newBar = {
+    ["name"] = "simpleshops:quartz_stockbar"
+}
+
+shop.setBarItem(newBar)
+```
+
+***
+
+#### setOwner
+`setOwner(string)`
+
+_This method sets a new owner if the string is a valid UUID!_
+```lua
+local shop = peripheral.find("shop")
+
+-- This is my literal UUID!
+local techtasticUuid = "4437fbab-c16c-46b8-afe2-0bf7d4d3fb7e"
+
+shop.setOwner(techtasticUuid)
+```
